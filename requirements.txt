@@ -1,0 +1,11 @@
+Docker==7.1.0
+Flask==3.1.2
+python-dotenv==1.2.1
+gunicorn==21.2.0
+flask-socketio
+psutil
+flask_cors
+pytest==9.0.2
+pytest-cov
+pytest-mock
+tzdata
